@@ -1,6 +1,6 @@
 # AngeLine
 ## The text-messenger of God.
-[AngeLine](https://Text-AngeLine.org) is a query-based SMS/MMS messaging service for instant Biblical scripture. Request types include:
+[AngeLine](https://text-angeline.github.io/text-angeline.org/) is a query-based SMS/MMS messaging service for instant Biblical scripture. Request types include:
 - Books (URLs)
 - Chapters (under 1600 characters)
 - Verses (Individual and ranges)
