@@ -36,6 +36,7 @@ The translation can be specified by appending it's respective abbreviation to th
   - God's Word (GW)
   - Holman Christian Standard Bible (HCSB)
   - 21st Century King James Version (KJ21)
+  - King James Version (KJV)
   - Green's Literal Translation (LITV)
   - English version of the Septuagint Bible (LXXE)
   - Modern King James Version (MKJV)
